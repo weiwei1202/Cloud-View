@@ -1,0 +1,18 @@
+# 观测数据在本地保存，Git 只管理代码和配置。
+/results/
+/resource/
+
+# Node 和打包输出
+/node_modules/
+/.npm-cache/
+/dist/
+/out/
+/coverage/
+
+# 本机配置和密钥
+/.idea/
+/.venv/
+.env
+.env.*
+!.env.example
+*.log
