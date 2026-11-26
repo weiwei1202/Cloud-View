@@ -26,6 +26,8 @@ Cloud View 是一个 Windows 桌面云结构可视化平台，用于联动查看
 
 ## 项目结构
 
+目录用途见 [项目目录说明](docs/project-layout.md)，日常提交、审核、发布与恢复步骤见 [代码与版本管理](docs/version-management.md)，版本变化见 [CHANGELOG](CHANGELOG.md)。当前仓库包版本为 `0.0.1`。
+
 ```text
 .
 ├── README.md

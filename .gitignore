@@ -8,6 +8,8 @@
 /dist/
 /out/
 /coverage/
+/archive/
+/releases/
 
 # 本机配置和密钥
 /.idea/
